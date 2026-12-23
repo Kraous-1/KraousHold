@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg/master/scripts/vcpkg.schema.json",
+  "name": "kraoushold",
+  "version-string": "0.1.0",
+  "description": "Kraous Hold SKSE plugin (cloud storage without Papyrus).",
+  "dependencies": [
+    "directxmath",
+    "directxtk",
+    "nlohmann-json",
+    "rapidcsv",
+    { "name": "spdlog", "default-features": false, "features": [ "wchar" ] },
+    "xbyak"
+  ]
+}
